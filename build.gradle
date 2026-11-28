@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.veeki.voicechat'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.veeki.voicechat'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+    }
+}
+
+dependencies {
+    // ZEGO Express Audio SDK. Real voice rooms still require secure room-token setup.
+    implementation 'im.zego:express-audio:3.25.0'
+}
